@@ -1,6 +1,6 @@
 ### Hi, I'm Yugana
  
-I study Electrical and Electronics Engineering at Eskişehir Technical University, specialising in signal processing. I'm most interested in running AI on hardware. Next term I'm taking AI processor design and SoC design.
+I study Electrical and Electronics Engineering at Eskişehir Technical University, specialising in signal processing.
  
 #### Projects
  
